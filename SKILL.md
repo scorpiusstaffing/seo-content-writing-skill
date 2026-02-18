@@ -48,7 +48,10 @@ This skill provides a comprehensive framework for writing SEO-optimized content 
 - **Long-tail variations**: Natural language questions
 - **Placement**: Title, H1, first 100 words, headers, conclusion
 
-### 2. Magnetic Headlines
+### 2. Magnetic Headlines (CRITICAL: Use Title Case)
+- **FIRST LETTER OF EVERY MAJOR WORD MUST BE CAPITALIZED**
+- ✅ Correct: "How to Automate Lead Qualification for Small Business"
+- ❌ Incorrect: "how to automate lead qualification for small business"
 - Include primary keyword near the beginning
 - Use power words (Ultimate, Complete, Essential)
 - Add numbers when applicable
